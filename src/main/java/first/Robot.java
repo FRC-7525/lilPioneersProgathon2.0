@@ -27,6 +27,8 @@ public class Robot extends TimedRobot {
     chooser.addDefault("Default Auto", DEFAULT_AUTO);
     chooser.add("My Auto", CUSTOM_AUTO);
     Tunables.publish("Auto choices", chooser);
+
+    System.out.println("Hello wordl");
   }
 
   /**
